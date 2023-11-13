@@ -1,30 +1,35 @@
-import React, { useState } from 'react';
-// You would import your TailwindCSS compiled CSS file here, typically in your main file (index.js or App.js)
-// import './output.css'; 
+import React, { useState } from "react";
 
 const Login = () => {
-    const [isSignInActive, setIsSignInActive] = useState(false);
+    const [isSignInActive, setIsSignInActive] = useState(true);
 
-    const toggleActive = () => {
+    const toggleForm = () => {
         setIsSignInActive(!isSignInActive);
     };
 
     return (
-        <div className="flex h-screen items-center justify-center bg-cover bg-fixed" style={{ backgroundImage: 'url(https://wallpapercave.com/wp/wp7425305.jpg)' }}>
-            <div className={`container mx-auto px-4 h-auto flex ${isSignInActive ? 'flex-col' : 'flex-row'} transition-all duration-500 ease-out`}>
-                <div className={`w-full max-w-md m-4 p-4 text-center bg-gray-800 bg-opacity-75 rounded-lg ${isSignInActive ? 'invisible opacity-0' : 'visible opacity-100'}`}>
-                    <div className="mb-8">
-                        <h2 className="text-2xl font-bold text-white">Bienvenido</h2>
-                        <p className="text-white">Si ya tienes una cuenta por favor inicia sesion aqui.</p>
+        <div className="flex h-screen bg-cover bg-center bg-no-repeat bg-fixed" style={{ backgroundImage: "url('../assets/img/cal.jpg')" }}>
+            <div className="m-auto p-10 bg-gray-800 bg-opacity-75 text-white w-full max-w-lg rounded-lg shadow-lg">
+                {isSignInActive ? (
+                    // Sign In Form
+                    <div className="space-y-6">
+                        <h2 className="text-3xl font-bold">Iniciar Sesion</h2>
+                        <input className="w-full text-center bg-transparent border-b border-white py-2" type="email" placeholder="Correo" />
+                        <input className="w-full text-center bg-transparent border-b border-white py-2" type="password" placeholder="Contraseña" />
+                        <button className="w-full bg-white text-gray-800 py-2 rounded-full font-bold mt-8" onClick={toggleForm}>Iniciar Sesion</button>
+                        <p className="pt-8">¿Aun no tienes una cuenta? <button className="text-blue-500" onClick={toggleForm}>Registrarse</button></p>
                     </div>
-                    <button onClick={toggleActive} className="px-10 py-2 text-black font-light bg-blue-500 rounded-full hover:bg-blue-600 transition-all duration-300 ease-in-out">
-                        Iniciar Sesion
-                    </button>
-                </div>
-                <form className={`w-full max-w-md m-4 p-4 text-center bg-gray-800 bg-opacity-75 rounded-lg ${isSignInActive ? 'visible opacity-100' : 'invisible opacity-0'}`}>
-                    <h2 className="text-2xl font-bold text-white mb-8">Crear una cuenta</h2>
-                    {/* ...rest of your input fields */}
-                </form>
+                ) : (
+                    // Sign Up Form
+                    <div className="space-y-6">
+                        <h2 className="text-3xl font-bold">Crear una cuenta</h2>
+                        <input className="w-full text-center bg-transparent border-b border-white py-2" type="text" placeholder="Nombre" />
+                        <input className="w-full text-center bg-transparent border-b border-white py-2" type="email" placeholder="Correo" />
+                        <input className="w-full text-center bg-transparent border-b border-white py-2" type="password" placeholder="Contraseña" />
+                        <button className="w-full bg-white text-gray-800 py-2 rounded-full font-bold mt-8" onClick={toggleForm}>Registrarse</button>
+                        <p className="pt-8">Si ya tienes una cuenta por favor <button className="text-blue-500" onClick={toggleForm}>inicia sesion aqui.</button></p>
+                    </div>
+                )}
             </div>
         </div>
     );
