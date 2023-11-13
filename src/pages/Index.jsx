@@ -1,14 +1,17 @@
-import React from 'react'
-import Header from '../components/Header'
-import Footer from '../components/Footer'
-function Index() {
-  return (
-    <div>
-      <Header/>
-    <div className='font-bold text-9xl'>Este es el index</div>
-    <Footer/>
-    </div>
-  )
+import Footer from '../Components/Footer';
+import Header from '../Components/Header';
+import Home from './Home';
+
+function index() {
+    return (
+        <>
+            <div className='flex flex-col justify-between h-screen'>
+                <Header />
+                <Home/>
+                <Footer />
+            </div>
+        </>
+    )
 }
 
-export default Index
+export default index
