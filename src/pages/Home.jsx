@@ -1,10 +1,19 @@
-import React from 'react'
-function Index() {
+import Footer from "../Components/footer";
+import Header from "../Components/Header";
+import Calendar from "../components/Calendar";
+
+function Home() {
   return (
-    <div className="flex">
-    <div className='font-bold'>Este es el index</div>
-    </div>
-  )
+    <>
+      <div className="grid-rows-3 grid-flow-col">
+        <Header />
+        <div>
+          <Calendar />
+          <Footer />
+        </div>
+      </div>
+    </>
+  );
 }
 
-export default Index
+export default Home;
