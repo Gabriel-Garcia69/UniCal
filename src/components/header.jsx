@@ -1,4 +1,6 @@
 import React from 'react';
+import Icon from './Icon'; 
+
 
 function Header() {
   return (
@@ -13,10 +15,12 @@ function Header() {
             src="https://cdn.builder.io/api/v1/image/assets/TEMP/7b45daf0-7734-4379-8820-e414915d75f4?"
             className="aspect-square object-contain object-center w-[47px] overflow-hidden shrink-0 max-w-full"
           />
+
           <div className="text-white text-4xl font-bold self-center whitespace-nowrap my-auto">
             Añadir Recordatorio
           </div>
         </button>
+        <Icon />
       </div>
     </div>
   );
