@@ -1,9 +1,22 @@
-import React from 'react'
+import React from 'react';
+import { Link } from 'react-router-dom';
 
-function header() {
+function Navbar() {
   return (
-    <div>header</div>
-  )
+    <nav>
+      <ul>
+        <li>
+          <Link to="/">Inicio</Link>
+        </li>
+        <li>
+          <Link to="/about">Acerca de</Link>
+        </li>
+        <li>
+          <Link to="/contact">Contacto</Link>
+        </li>
+      </ul>
+    </nav>
+  );
 }
 
-export default header
+export default Navbar;
