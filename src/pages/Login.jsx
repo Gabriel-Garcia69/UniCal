@@ -1,4 +1,5 @@
-import React, { useState } from "react";
+import { useState } from "react";
+import cal from '../assets/img/cal.jpg'
 
 const Login = () => {
     const [isSignInActive, setIsSignInActive] = useState(true);
@@ -8,7 +9,7 @@ const Login = () => {
     };
 
     return (
-        <div className="flex h-screen bg-cover bg-center bg-no-repeat bg-fixed" style={{ backgroundImage: "url('../assets/img/cal.jpg')" }}>
+        <div className="flex h-screen bg-cover bg-center bg-no-repeat bg-fixed" style={{ backgroundImage: `url(${cal})` }}>
             <div className="m-auto p-10 bg-gray-800 bg-opacity-75 text-white w-full max-w-lg rounded-lg shadow-lg">
                 {isSignInActive ? (
                     // Sign In Form

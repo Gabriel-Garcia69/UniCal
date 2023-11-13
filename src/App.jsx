@@ -1,20 +1,28 @@
 import './App.css';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import AppRouter from '../AppRouter';
+import { BrowserRouter, useRoutes } from 'react-router-dom';
 import Login from './pages/Login';
+import Home from './pages/Home';
 import Header from './components/Header';
 import Footer from './components/Footer';
+
+const AppRoutes = () =>{
+  let routes = useRoutes([
+    {path: '/Login', element: <Login/>},
+ 
+  ])
+  return routes
+}
+
+
 function App() {
   return (
-    <>
-      <BrowserRouter>
-        <AppRouter />
-        <Routes>
-        <Route path="/Login" element={<Login/>}></Route>
-        </Routes>
-      </BrowserRouter>
-      
-    </>
+    <BrowserRouter>
+    <Header/>
+    <AppRoutes/>
+    <Home/>
+    <Footer/>
+    </BrowserRouter>
+
   );
 }
 
