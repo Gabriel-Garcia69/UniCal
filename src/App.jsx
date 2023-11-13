@@ -8,6 +8,8 @@ import Footer from './components/Footer';
 const AppRoutes = () =>{
   let routes = useRoutes([
     {path: '/Login', element: <Login/>},
+    {path:"/", element: <Home />} 
+
  
   ])
   return routes
@@ -19,7 +21,6 @@ function App() {
     <BrowserRouter>
     <Header/>
     <AppRoutes/>
-    <Home/>
     <Footer/>
     </BrowserRouter>
 
