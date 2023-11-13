@@ -6,9 +6,10 @@ function Header() {
   return (
     <div className="flex flex-col items-stretch">
       <div className="bg-green-700 flex w-full justify-between gap-5 pl-12 pr-11 py-6 max-md:max-w-full max-md:flex-wrap max-md:px-5">
-        <div className="text-white text-8xl font-bold grow shrink basis-auto mt-3 max-md:text-4xl">
+        <form action="/" className="text-white text-8xl font-bold grow shrink basis-auto mt-3 max-md:text-4xl"><button>
           UniCal
-        </div>
+          </button>
+        </form>
         <button className="bg-green-900 self-stretch flex items-stretch justify-between gap-3.5 px-5 py-6 rounded-xl max-md:max-w-full max-md:flex-wrap hover:bg-green-800">
           <img
             loading="lazy"
