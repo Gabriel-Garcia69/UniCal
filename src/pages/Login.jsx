@@ -12,7 +12,7 @@ const Login = () => {
         <div className="flex h-screen bg-cover bg-center bg-no-repeat bg-fixed" style={{ backgroundImage: `url(${cal})` }}>
             <div className="m-auto p-10 bg-gray-800 bg-opacity-75 text-white w-full max-w-lg rounded-lg shadow-lg">
                 {isSignInActive ? (
-                    // Sign In Form
+                    // iniciar sesion
                     <div className="space-y-6">
                         <h2 className="text-3xl font-bold">Iniciar Sesion</h2>
                         <input className="w-full text-center bg-transparent border-b border-white py-2" type="email" placeholder="Correo" />
@@ -21,7 +21,7 @@ const Login = () => {
                         <p className="pt-8">¿Aun no tienes una cuenta? <button className="text-blue-500" onClick={toggleForm}>Registrarse</button></p>
                     </div>
                 ) : (
-                    // Sign Up Form
+                    // crear cuenta
                     <div className="space-y-6">
                         <h2 className="text-3xl font-bold">Crear una cuenta</h2>
                         <input className="w-full text-center bg-transparent border-b border-white py-2" type="text" placeholder="Nombre" />
